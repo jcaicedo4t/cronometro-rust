@@ -1,4 +1,4 @@
-use eframe::egui;
+﻿use eframe::egui;
 use std::time::{Duration, Instant};
 
 struct StopwatchApp {
@@ -45,7 +45,7 @@ impl eframe::App for StopwatchApp {
                 ui.vertical_centered(|ui| {
                     ui.add_space(22.0);
                     ui.label(
-                        egui::RichText::new("CRONÓMETRO")
+                        egui::RichText::new("CRONÃ“METRO")
                             .size(17.0)
                             .strong()
                             .color(egui::Color32::from_rgb(167, 139, 250)),
@@ -62,7 +62,7 @@ impl eframe::App for StopwatchApp {
                     );
 
                     ui.add_space(30.0);
-                    ui.horizontal centered(|ui| {
+                    ui.horizontal_centered(|ui| {
                         if self.started_at.is_some() {
                             if ui
                                 .add_sized(
@@ -136,7 +136,7 @@ impl eframe::App for StopwatchApp {
                             ui.vertical_centered(|ui| {
                                 ui.add_space(15.0);
                                 ui.label(
-                                    egui::RichText::new("Las vueltas aparecerán aquí.")
+                                    egui::RichText::new("Las vueltas aparecerÃ¡n aquÃ­.")
                                         .color(egui::Color32::GRAY),
                                 );
                             });
@@ -171,13 +171,14 @@ fn main() -> eframe::Result<()> {
         viewport: egui::ViewportBuilder::default()
             .with_inner_size([560.0, 420.0])
             .with_min_inner_size([460.0, 360.0])
-            .with_title("Cronómetro Rust"),
+            .with_title("CronÃ³metro Rust"),
         ..Default::default()
     };
 
     eframe::run_native(
-        "Cronómetro Rust",
+        "CronÃ³metro Rust",
         options,
         Box::new(|_cc| Ok(Box::new(StopwatchApp::default()))),
     )
 }
+
